@@ -1,0 +1,727 @@
+ID,tenure,custcat,internet,voice,marital,age,address,churn prob. next 12 m,remaining CLV,expected CLV loss
+493,4,Basic service,Yes,No,Unmarried,37,2,0.4311,615.9338,265.5123
+53,10,Total service,Yes,Yes,Unmarried,22,0,0.3945,662.8918,261.5335
+846,6,Basic service,No,No,Unmarried,21,0,0.3781,690.7873,261.1932
+576,13,Basic service,Yes,Yes,Married,23,4,0.4273,611.1529,261.1557
+954,10,Total service,Yes,Yes,Unmarried,23,1,0.3805,684.129,260.3053
+422,4,Basic service,Yes,Yes,Married,25,3,0.5261,494.6077,260.2181
+187,12,Basic service,Yes,No,Married,22,1,0.3883,669.9861,260.1778
+156,3,Plus service,Yes,Yes,Married,24,2,0.3591,717.8473,257.7953
+616,11,Basic service,Yes,No,Unmarried,32,8,0.3589,716.7895,257.2901
+136,2,Basic service,Yes,Yes,Unmarried,40,19,0.3488,730.8005,254.8864
+251,2,Basic service,Yes,No,Unmarried,40,9,0.3398,744.2651,252.9095
+484,7,Basic service,No,No,Unmarried,23,3,0.3305,764.8794,252.8116
+109,13,Basic service,Yes,Yes,Unmarried,54,2,0.3312,760.4517,251.8841
+76,8,Basic service,Yes,No,Unmarried,46,3,0.3238,775.8542,251.1975
+199,7,Basic service,Yes,No,Unmarried,40,9,0.3221,778.6196,250.8316
+19,1,Basic service,No,No,Unmarried,24,3,0.337,743.5086,250.5519
+325,12,Basic service,No,No,Unmarried,22,1,0.3237,773.944,250.5321
+239,16,Basic service,No,No,Unmarried,19,0,0.3246,769.1991,249.6819
+157,4,Basic service,Yes,No,Unmarried,47,5,0.3167,785.4554,248.7293
+116,13,Basic service,Yes,No,Unmarried,34,11,0.3134,791.0252,247.8799
+228,21,Basic service,Yes,No,Unmarried,29,7,0.3212,770.7036,247.545
+169,7,Basic service,No,Yes,Unmarried,31,10,0.3048,807.6682,246.1954
+101,13,Total service,Yes,No,Unmarried,20,1,0.3024,810.3461,245.0174
+936,20,Basic service,Yes,No,Married,25,4,0.3041,802.1738,243.901
+127,22,Total service,Yes,Yes,Unmarried,23,3,0.2966,814.2642,241.4954
+592,12,Total service,Yes,Yes,Married,23,2,0.2852,841.7197,240.0337
+374,16,Total service,Yes,Yes,Unmarried,26,7,0.2859,838.2516,239.692
+330,14,Basic service,Yes,No,Unmarried,36,13,0.2837,843.5406,239.3068
+663,3,Basic service,No,No,Married,21,1,0.2818,840.6545,236.9109
+732,8,Basic service,Yes,No,Married,42,2,0.2758,858.9536,236.867
+518,13,Total service,Yes,Yes,Married,23,3,0.2741,861.7837,236.2088
+182,9,Basic service,No,No,Unmarried,33,1,0.2688,871.946,234.396
+29,9,Basic service,No,No,Married,21,1,0.2679,873.6982,234.0368
+779,5,Total service,Yes,Yes,Married,28,3,0.2692,867.6975,233.5788
+504,8,Plus service,No,Yes,Unmarried,22,3,0.2651,878.4071,232.8614
+517,4,Basic service,No,No,Unmarried,36,0,0.2683,867.1011,232.6255
+724,10,Total service,Yes,Yes,Married,28,2,0.2627,883.5462,232.0935
+827,11,Basic service,No,No,Unmarried,26,7,0.2618,885.2286,231.7728
+192,13,Total service,Yes,Yes,Unmarried,33,7,0.2598,888.8474,230.9173
+997,7,Basic service,No,No,Unmarried,34,2,0.2606,885.9595,230.8728
+721,18,Basic service,No,No,Unmarried,25,4,0.2602,886.047,230.5873
+555,9,Basic service,No,No,Unmarried,28,7,0.2561,895.6576,229.3793
+823,21,Total service,Yes,Yes,Married,24,0,0.2561,892.7363,228.5876
+486,3,Basic service,Yes,Yes,Unmarried,23,2,0.6651,343.067,228.1884
+69,16,Basic service,No,No,Unmarried,27,5,0.2514,904.3656,227.3327
+849,7,Total service,Yes,No,Unmarried,32,1,0.2502,905.3845,226.4827
+866,8,Total service,Yes,Yes,Unmarried,42,3,0.2495,907.5266,226.4412
+381,12,Basic service,No,No,Unmarried,34,2,0.2456,916.5229,225.0768
+186,24,Basic service,No,No,Unmarried,26,2,0.2456,912.3253,224.0411
+158,15,Basic service,No,No,Unmarried,35,0,0.2433,920.7746,223.9928
+146,46,Basic service,Yes,No,Unmarried,25,5,0.2529,885.1068,223.8377
+490,18,Plus service,Yes,No,Unmarried,29,4,0.2429,920.6576,223.5938
+449,28,Total service,Yes,Yes,Married,20,1,0.245,911.3007,223.2865
+245,24,Basic service,Yes,No,Unmarried,39,11,0.2428,918.0209,222.9002
+914,8,Basic service,No,No,Unmarried,39,0,0.2403,925.0662,222.3393
+996,10,Basic service,No,No,Unmarried,39,0,0.2355,935.8054,220.4235
+532,9,Basic service,No,No,Unmarried,29,9,0.2351,936.0403,220.0904
+635,9,Basic service,No,No,Married,24,3,0.2341,938.1152,219.5889
+113,3,Basic service,No,Yes,Unmarried,37,13,0.2397,914.9886,219.2863
+969,15,Basic service,No,No,Married,25,0,0.232,943.6436,218.8844
+334,20,Total service,Yes,Yes,Unmarried,37,5,0.2283,949.9147,216.8946
+262,19,Basic service,Yes,No,Unmarried,46,11,0.2263,954.5438,215.9931
+54,7,Basic service,No,No,Married,26,3,0.225,953.9283,214.5881
+248,24,Basic service,No,No,Unmarried,26,7,0.2207,964.7733,212.8945
+958,6,Plus service,No,No,Unmarried,20,0,0.2212,959.4714,212.2658
+597,19,Plus service,No,Yes,Unmarried,26,2,0.2164,975.6183,211.0798
+363,32,Total service,Yes,Yes,Married,23,2,0.218,967.1662,210.8835
+234,7,Basic service,No,No,Unmarried,37,5,0.2173,969.1455,210.6042
+80,26,Total service,Yes,Yes,Unmarried,42,0,0.2156,975.0068,210.2271
+821,10,Basic service,No,No,Married,26,4,0.213,981.3809,209.0439
+675,49,E-service,Yes,Yes,Unmarried,25,1,0.2149,966.9568,207.8302
+338,22,Basic service,No,No,Married,23,3,0.2064,996.6037,205.7003
+566,8,E-service,Yes,No,Married,27,0,0.2077,990.1989,205.6803
+888,14,Total service,Yes,Yes,Married,34,4,0.2045,1001.2394,204.7413
+900,20,Total service,Yes,Yes,Unmarried,46,2,0.2031,1004.3045,203.9804
+783,30,Plus service,Yes,No,Married,23,0,0.2039,999.614,203.8529
+666,32,Basic service,No,No,Unmarried,33,1,0.2013,1004.7913,202.3139
+951,16,Basic service,No,No,Unmarried,35,7,0.1991,1013.2111,201.7711
+596,39,Total service,Yes,Yes,Unmarried,34,4,0.1984,1008.9875,200.2213
+812,28,Basic service,No,No,Married,22,3,0.197,1016.1076,200.1733
+750,6,Basic service,No,No,Married,29,4,0.1985,1005.3573,199.5958
+567,18,Basic service,No,No,Married,28,3,0.1927,1027.5693,198.0513
+214,28,E-service,Yes,No,Unmarried,29,4,0.193,1025.372,197.8778
+8,38,Total service,Yes,Yes,Unmarried,35,5,0.1934,1021.2735,197.4745
+299,48,Total service,Yes,Yes,Unmarried,32,2,0.1945,1015.0496,197.4533
+395,28,Plus service,Yes,No,Unmarried,36,3,0.1918,1028.1753,197.1756
+394,54,Total service,Yes,Yes,Unmarried,27,3,0.1946,1012.9063,197.091
+179,33,Total service,Yes,No,Unmarried,26,5,0.1909,1028.6423,196.4057
+94,35,Total service,Yes,Yes,Unmarried,33,9,0.1903,1029.5285,195.9098
+270,33,Basic service,No,No,Unmarried,33,4,0.1869,1038.158,194.0409
+26,1,Plus service,No,No,Unmarried,21,0,0.1975,979.8113,193.4802
+375,7,Basic service,No,No,Unmarried,43,4,0.1871,1031.6958,193.074
+535,25,Plus service,No,No,Unmarried,20,0,0.1846,1045.4742,193.0407
+590,31,Basic service,No,No,Married,24,3,0.1836,1046.5746,192.154
+443,19,Total service,Yes,Yes,Married,30,10,0.1807,1055.0208,190.6695
+802,22,Total service,Yes,No,Married,28,0,0.1799,1056.8351,190.176
+343,30,Basic service,Yes,No,Unmarried,43,18,0.1801,1055.19,190.0367
+409,39,Basic service,No,No,Unmarried,34,2,0.1805,1051.7072,189.8686
+281,51,Total service,Yes,Yes,Unmarried,28,8,0.1811,1046.6157,189.5927
+114,53,E-service,Yes,No,Unmarried,22,1,0.1813,1045.671,189.5708
+499,6,Plus service,No,No,Unmarried,24,2,0.1806,1043.1952,188.4403
+741,34,E-service,Yes,No,Unmarried,29,5,0.1775,1060.4106,188.2469
+729,19,Basic service,No,No,Unmarried,41,5,0.1766,1064.6245,188.0111
+416,58,E-service,Yes,Yes,Unmarried,28,5,0.1788,1050.5454,187.7952
+73,20,Basic service,No,No,Unmarried,42,4,0.1757,1066.876,187.421
+259,37,Total service,Yes,No,Unmarried,33,1,0.1758,1063.909,187.0002
+350,42,Total service,Yes,Yes,Married,32,0,0.1758,1062.4945,186.7715
+15,9,Basic service,No,No,Unmarried,46,3,0.1761,1059.6165,186.5485
+387,33,Basic service,No,No,Unmarried,33,7,0.1748,1067.3286,186.548
+843,50,Basic service,No,No,Unmarried,25,6,0.1756,1060.5849,186.2884
+758,24,E-service,Yes,No,Married,25,3,0.1731,1072.8162,185.7527
+202,24,Total service,Yes,No,Unmarried,39,2,0.1718,1076.143,184.8356
+43,27,Basic service,No,No,Married,28,4,0.1716,1076.2792,184.6596
+558,10,Plus service,No,No,Unmarried,23,4,0.1728,1068.2989,184.6243
+429,13,Plus service,No,Yes,Unmarried,32,7,0.1707,1076.0995,183.6992
+907,22,Basic service,No,No,Married,33,2,0.1691,1082.6847,183.0314
+444,33,Basic service,No,No,Unmarried,30,11,0.1691,1081.24,182.849
+197,22,Basic service,No,No,Unmarried,43,4,0.1683,1084.4421,182.5357
+407,44,Total service,Yes,Yes,Married,32,1,0.1692,1078.3592,182.4694
+608,35,Basic service,No,No,Unmarried,34,7,0.1682,1083.1312,182.1556
+571,20,E-service,Yes,No,Unmarried,32,10,0.1671,1087.2112,181.6798
+884,23,E-service,Yes,No,Unmarried,31,10,0.1668,1088.1934,181.4826
+464,30,E-service,Yes,No,Married,23,4,0.1667,1087.7731,181.3181
+380,33,Basic service,No,No,Married,28,3,0.1662,1088.3714,180.9222
+55,52,Basic service,No,No,Unmarried,27,6,0.1673,1081.0788,180.8945
+42,15,Plus service,No,No,Unmarried,28,0,0.1663,1087.5709,180.8885
+557,34,Plus service,No,Yes,Unmarried,30,3,0.1661,1088.6224,180.7682
+964,26,Basic service,No,No,Married,30,4,0.1656,1090.9605,180.6503
+684,55,Basic service,Yes,No,Unmarried,46,8,0.1671,1080.7867,180.6489
+364,38,E-service,Yes,No,Unmarried,33,3,0.1656,1088.8308,180.3402
+521,46,Total service,Yes,Yes,Married,29,4,0.1649,1088.7887,179.5356
+27,42,Total service,Yes,Yes,Unmarried,40,7,0.1637,1092.7211,178.9059
+835,22,Plus service,No,Yes,Unmarried,30,8,0.1626,1098.2048,178.6115
+941,13,Basic service,No,No,Unmarried,41,9,0.163,1094.0572,178.3397
+72,16,E-service,Yes,No,Unmarried,39,6,0.1621,1098.1295,177.9848
+384,23,E-service,No,No,Unmarried,20,1,0.1614,1101.3593,177.7286
+731,16,Basic service,No,No,Unmarried,36,13,0.1616,1099.303,177.6356
+92,38,Basic service,No,No,Unmarried,42,1,0.1604,1101.9345,176.7988
+273,50,Total service,Yes,Yes,Unmarried,34,10,0.1599,1100.5949,176.0221
+23,53,Total service,Yes,Yes,Unmarried,33,10,0.1587,1103.0445,175.0843
+168,16,Basic service,No,No,Married,34,5,0.1578,1108.4125,174.9068
+584,35,Basic service,No,No,Unmarried,40,5,0.1561,1113.5166,173.8356
+223,37,Basic service,No,No,Unmarried,37,7,0.1556,1114.5319,173.4072
+468,24,Basic service,No,No,Married,30,7,0.1551,1116.9236,173.2345
+235,63,Total service,Yes,Yes,Unmarried,29,10,0.1565,1106.7265,173.1887
+906,19,Basic service,No,No,Unmarried,46,5,0.1551,1116.0624,173.1388
+745,32,Basic service,No,No,Unmarried,37,9,0.1547,1117.6224,172.863
+86,33,Basic service,No,No,Married,27,7,0.1539,1119.3499,172.3183
+585,44,Basic service,Yes,No,Unmarried,41,21,0.1541,1117.0107,172.1523
+790,44,E-service,Yes,Yes,Married,37,1,0.1537,1118.2088,171.8231
+34,11,E-service,Yes,No,Married,27,8,0.1544,1112.3235,171.7492
+650,23,Basic service,No,No,Unmarried,50,1,0.153,1122.1423,171.6664
+221,8,Plus service,No,No,Unmarried,30,1,0.1543,1107.4924,170.8479
+481,14,Basic service,No,No,Married,31,9,0.1521,1120.9204,170.4984
+937,14,Basic service,No,No,Unmarried,49,4,0.1519,1121.3535,170.3643
+298,34,Basic service,No,Yes,Unmarried,51,8,0.1512,1126.1862,170.3174
+379,47,Total service,No,Yes,Unmarried,25,2,0.1513,1123.6769,170.066
+183,22,E-service,Yes,No,Married,34,1,0.1496,1130.5451,169.1036
+314,21,Total service,Yes,Yes,Married,44,4,0.1485,1133.1176,168.2405
+143,20,Total service,Yes,No,Married,34,2,0.1485,1132.8086,168.2205
+241,44,Basic service,No,No,Unmarried,31,12,0.1474,1134.758,167.2215
+463,25,Plus service,No,No,Unmarried,30,0,0.1462,1139.4691,166.5914
+984,14,Basic service,No,No,Married,37,5,0.146,1135.8936,165.8242
+560,51,Total service,Yes,Yes,Unmarried,36,13,0.1441,1142.1591,164.6197
+979,45,Basic service,Yes,No,Married,39,15,0.1439,1143.7399,164.6122
+457,31,Total service,Yes,Yes,Married,32,13,0.1428,1148.3683,163.9755
+903,54,Basic service,No,No,Married,28,2,0.1428,1145.182,163.5495
+798,33,Total service,Yes,Yes,Unmarried,39,17,0.1422,1149.8889,163.4795
+376,20,Basic service,No,No,Married,31,10,0.1421,1149.0842,163.2322
+824,25,Total service,Yes,Yes,Unmarried,51,9,0.1417,1151.0936,163.0864
+611,17,Plus service,No,No,Married,21,0,0.1417,1148.673,162.7651
+151,50,Basic service,No,No,Married,27,5,0.1406,1151.7444,161.9911
+578,4,Basic service,No,No,Unmarried,40,12,0.145,1114.9585,161.6674
+699,15,Total service,Yes,No,Married,30,8,0.1402,1151.0614,161.4027
+377,35,E-service,Yes,No,Unmarried,38,7,0.139,1158.0787,160.9972
+310,59,Basic service,No,No,Married,25,4,0.1393,1153.8272,160.7672
+898,26,E-service,Yes,Yes,Unmarried,47,13,0.1371,1163.1013,159.4717
+434,41,E-service,Yes,Yes,Married,44,1,0.1369,1163.1224,159.2584
+511,28,Total service,No,Yes,Unmarried,36,3,0.1357,1167.0983,158.3235
+904,52,Basic service,No,No,Unmarried,39,6,0.136,1164.194,158.3029
+756,32,Basic service,Yes,No,Unmarried,47,25,0.1356,1167.4507,158.2541
+957,16,Basic service,No,No,Married,39,5,0.1362,1162.0489,158.2404
+203,64,E-service,Yes,No,Married,24,0,0.136,1162.3147,158.0413
+540,39,Total service,Yes,Yes,Married,34,11,0.1352,1167.921,157.9332
+390,64,E-service,Yes,Yes,Married,31,5,0.1355,1163.7533,157.6367
+706,56,E-service,Yes,Yes,Married,30,9,0.1344,1167.9696,156.9631
+534,33,E-service,Yes,No,Married,34,2,0.1337,1172.3049,156.7779
+568,36,E-service,Yes,No,Married,32,3,0.1334,1173.1623,156.4671
+761,43,Total service,Yes,Yes,Married,38,7,0.1331,1173.3071,156.1614
+747,63,E-service,Yes,Yes,Married,37,1,0.1333,1169.9012,155.963
+271,39,Plus service,No,No,Unmarried,25,4,0.1325,1175.4464,155.6916
+524,32,Basic service,No,No,Married,34,7,0.1322,1176.4067,155.5349
+227,43,Total service,Yes,Yes,Married,43,3,0.1321,1175.9742,155.3716
+679,19,Total service,No,Yes,Married,27,3,0.1319,1174.854,154.949
+546,48,Total service,Yes,Yes,Married,31,12,0.1315,1177.1321,154.78
+385,53,E-service,Yes,No,Unmarried,31,10,0.1308,1178.4436,154.1176
+211,13,Basic service,No,No,Unmarried,55,3,0.1307,1173.1329,153.3801
+595,23,Plus service,No,No,Married,22,1,0.1287,1184.6915,152.4854
+141,29,Total service,Yes,Yes,Married,37,13,0.1282,1187.1186,152.1768
+905,38,Basic service,No,No,Married,30,10,0.1282,1187.2581,152.1587
+594,47,Basic service,No,No,Married,34,4,0.1282,1186.3437,152.1052
+164,29,Plus service,No,No,Unmarried,26,7,0.1278,1188.0687,151.8807
+74,48,E-service,Yes,Yes,Unmarried,43,13,0.1279,1187.0239,151.8556
+448,64,Basic service,No,No,Unmarried,39,5,0.1278,1185.3092,151.4863
+669,12,E-service,No,No,Married,19,0,0.1285,1177.5136,151.3477
+880,38,E-service,Yes,No,Married,30,6,0.127,1190.315,151.2281
+562,53,Total service,No,Yes,Unmarried,33,1,0.1272,1188.4109,151.1932
+952,44,Total service,Yes,Yes,Married,39,8,0.1262,1192.2493,150.4629
+619,59,E-service,No,Yes,Unmarried,30,2,0.1257,1192.0476,149.8032
+294,24,Plus service,Yes,No,Unmarried,43,14,0.1239,1197.7965,148.4314
+152,57,Plus service,Yes,No,Unmarried,37,11,0.1233,1198.963,147.8662
+201,35,Basic service,No,No,Unmarried,43,12,0.1213,1206.1459,146.3638
+117,31,Plus service,No,No,Unmarried,31,4,0.1214,1205.9395,146.3478
+336,34,Basic service,No,No,Unmarried,55,2,0.121,1206.9981,146.087
+715,6,Total service,Yes,No,Married,35,6,0.1243,1174.0072,145.9735
+30,13,E-service,Yes,No,Married,33,9,0.1216,1196.9009,145.4979
+81,41,Total service,Yes,Yes,Married,34,15,0.1201,1209.4515,145.2953
+772,4,Plus service,No,No,Married,22,1,0.1247,1163.6193,145.1355
+549,45,Basic service,No,No,Married,32,9,0.1198,1210.0466,145.0171
+302,17,Plus service,Yes,No,Married,41,7,0.1203,1204.0914,144.8933
+887,16,Total service,Yes,Yes,Unmarried,49,17,0.1203,1203.3259,144.7847
+529,50,Total service,No,Yes,Married,25,1,0.1194,1210.917,144.5843
+840,31,Total service,Yes,Yes,Married,37,15,0.1191,1212.0514,144.4128
+291,13,Total service,Yes,No,Married,43,1,0.1201,1200.7974,144.191
+122,33,Basic service,No,No,Unmarried,41,15,0.1184,1214.1974,143.7994
+87,10,E-service,No,No,Unmarried,26,6,0.1198,1196.7144,143.3616
+911,43,Plus service,No,No,Unmarried,29,4,0.1178,1216.075,143.2073
+206,29,Basic service,No,No,Married,37,9,0.1177,1215.8554,143.0942
+46,65,E-service,Yes,Yes,Married,41,3,0.1176,1214.4441,142.8746
+341,20,Basic service,No,No,Married,41,7,0.1174,1214.0233,142.4663
+966,51,Total service,Yes,Yes,Married,45,4,0.117,1217.7766,142.4557
+803,14,Plus service,No,No,Married,26,1,0.1175,1208.8632,142.0327
+480,54,Basic service,Yes,No,Unmarried,68,7,0.1162,1219.9111,141.6945
+782,4,Basic service,No,No,Married,37,8,0.1206,1174.0217,141.5369
+137,40,Basic service,No,No,Unmarried,38,17,0.1152,1223.5081,140.9258
+423,17,Plus service,No,No,Unmarried,35,4,0.1158,1216.2937,140.8373
+456,15,Basic service,No,No,Unmarried,54,7,0.1155,1215.2736,140.3667
+477,54,Total service,Yes,Yes,Unmarried,40,19,0.1141,1226.0038,139.8299
+12,7,Plus service,No,Yes,Unmarried,35,14,0.1156,1199.8838,138.7089
+815,29,Plus service,No,No,Unmarried,31,7,0.1118,1232.216,137.8105
+506,32,Basic service,No,No,Unmarried,54,6,0.1115,1233.6025,137.5534
+740,38,Plus service,No,No,Unmarried,33,4,0.1105,1237.0137,136.6371
+983,34,Plus service,No,No,Married,23,3,0.1103,1237.3466,136.4317
+683,29,Plus service,No,No,Married,24,3,0.1103,1236.5482,136.3982
+439,48,Plus service,No,Yes,Unmarried,35,11,0.1101,1237.8107,136.3303
+13,41,Basic service,No,No,Married,38,8,0.1099,1238.5893,136.1552
+649,27,Plus service,No,No,Married,28,0,0.1098,1237.4943,135.8956
+856,50,Plus service,No,No,Unmarried,28,6,0.1094,1240.0032,135.6014
+711,38,Total service,No,Yes,Married,31,2,0.1093,1240.3132,135.5806
+194,71,Plus service,No,Yes,Unmarried,39,2,0.1094,1238.185,135.4701
+730,17,Basic service,No,No,Married,41,9,0.1097,1232.8328,135.277
+222,3,Total service,No,Yes,Unmarried,36,7,0.1131,1186.2751,134.1719
+108,26,Total service,No,Yes,Unmarried,39,8,0.1079,1242.5122,134.1203
+786,24,Basic service,No,No,Married,48,3,0.1075,1242.9631,133.6744
+659,24,E-service,Yes,No,Married,35,10,0.107,1244.5391,133.1492
+269,16,Plus service,No,No,Married,24,5,0.1073,1238.6921,132.8816
+909,5,Plus service,No,No,Unmarried,39,0,0.1097,1207.2916,132.4117
+632,18,Basic service,Yes,No,Married,52,20,0.1061,1243.6715,131.9632
+780,27,Total service,No,Yes,Unmarried,35,12,0.1054,1249.9588,131.7775
+641,20,Total service,Yes,No,Unmarried,38,19,0.105,1248.0801,131.0864
+153,61,Total service,Yes,Yes,Unmarried,48,14,0.1045,1253.7198,131.024
+955,7,Total service,No,Yes,Unmarried,41,6,0.1071,1222.2197,130.9301
+670,24,Total service,Yes,Yes,Married,43,15,0.1041,1252.6788,130.4262
+514,38,E-service,Yes,No,Unmarried,40,15,0.1037,1256.7291,130.2768
+547,49,Basic service,No,No,Unmarried,57,3,0.1023,1260.8481,129.013
+537,67,Total service,Yes,Yes,Married,40,10,0.1021,1260.6952,128.6707
+819,5,Total service,Yes,No,Married,35,9,0.1052,1219.1449,128.2454
+868,18,Total service,No,Yes,Married,34,4,0.1021,1254.989,128.1034
+838,34,Plus service,No,No,Married,24,5,0.1008,1264.7061,127.4952
+231,22,Plus service,No,No,Unmarried,33,9,0.1012,1260.2058,127.4806
+340,28,Plus service,No,No,Married,31,0,0.1001,1265.5061,126.7106
+572,66,Total service,Yes,Yes,Married,39,12,0.0999,1267.3115,126.6244
+510,42,E-service,No,No,Unmarried,33,2,0.0996,1268.8929,126.3963
+896,24,Basic service,No,No,Unmarried,44,19,0.0997,1265.438,126.1238
+333,26,Basic service,No,No,Unmarried,45,18,0.0995,1266.634,126.0592
+280,35,Basic service,No,No,Unmarried,45,17,0.099,1270.1119,125.763
+139,23,Plus service,No,No,Married,25,6,0.0988,1267.5106,125.2197
+342,72,Total service,Yes,Yes,Unmarried,41,20,0.0984,1271.6305,125.1047
+971,48,Basic service,No,No,Unmarried,45,15,0.0982,1273.1612,125.0502
+656,54,Plus service,No,No,Unmarried,33,5,0.098,1273.734,124.8251
+121,51,Basic service,No,No,Unmarried,48,12,0.0978,1274.5031,124.6052
+626,20,Basic service,No,No,Married,49,5,0.0977,1268.87,123.997
+266,48,Basic service,No,No,Married,45,5,0.097,1276.8702,123.8456
+31,56,E-service,Yes,No,Married,37,6,0.0969,1276.9388,123.7692
+210,52,Plus service,No,No,Married,23,4,0.0968,1277.3266,123.6857
+478,25,Plus service,No,No,Unmarried,41,3,0.0971,1273.2589,123.6526
+833,69,Basic service,Yes,No,Married,42,23,0.0966,1277.3248,123.3879
+287,38,Total service,No,Yes,Married,37,1,0.0963,1278.4148,123.1538
+993,34,Plus service,Yes,No,Married,52,2,0.0962,1278.4236,122.9374
+829,23,E-service,No,No,Married,25,2,0.0961,1275.4471,122.5124
+408,46,E-service,Yes,No,Unmarried,45,12,0.0956,1281.1497,122.4384
+189,63,Plus service,No,Yes,Married,28,9,0.095,1282.5079,121.8679
+536,31,Plus service,No,No,Unmarried,34,9,0.0951,1280.9229,121.8543
+123,14,Basic service,No,No,Married,47,7,0.096,1267.9783,121.7391
+181,69,Total service,Yes,Yes,Married,42,11,0.0947,1283.2578,121.5045
+417,18,Basic service,No,No,Married,44,10,0.0951,1274.9277,121.2335
+525,29,E-service,No,No,Unmarried,29,9,0.0944,1282.6568,121.0511
+792,58,Basic service,Yes,No,Married,46,23,0.0939,1286.0529,120.8052
+816,28,Plus service,No,No,Unmarried,36,8,0.0938,1284.0904,120.4362
+813,39,E-service,Yes,No,Unmarried,39,19,0.0936,1286.745,120.4269
+278,61,Plus service,No,Yes,Unmarried,46,5,0.0935,1287.2102,120.3907
+877,17,Plus service,No,No,Unmarried,41,4,0.0943,1276.3091,120.3518
+286,26,Plus service,Yes,No,Married,39,15,0.093,1285.7066,119.5823
+538,55,Plus service,No,Yes,Unmarried,45,8,0.0911,1294.8636,117.9654
+978,45,Basic service,No,No,Unmarried,51,13,0.091,1295.1551,117.8065
+371,56,Total service,Yes,No,Married,38,8,0.0905,1296.8621,117.3073
+882,46,Total service,Yes,Yes,Married,48,12,0.0903,1297.1764,117.1543
+867,33,Basic service,No,No,Married,40,14,0.09,1296.83,116.6613
+985,6,Plus service,No,No,Unmarried,32,10,0.092,1259.7918,115.9242
+16,29,E-service,Yes,No,Married,38,12,0.0893,1297.9155,115.8543
+285,23,Plus service,No,No,Married,35,0,0.0895,1294.8629,115.8295
+145,2,Plus service,No,No,Unmarried,36,3,0.0942,1227.5739,115.6858
+735,45,E-service,No,No,Unmarried,37,2,0.0885,1302.8575,115.2429
+541,52,Plus service,No,Yes,Married,35,8,0.0878,1305.252,114.5449
+893,54,Plus service,No,Yes,Unmarried,55,1,0.0875,1305.9649,114.3172
+851,64,E-service,No,Yes,Unmarried,37,10,0.0874,1306.1878,114.1944
+927,42,Total service,Yes,Yes,Unmarried,54,19,0.0872,1306.391,113.9684
+102,64,Plus service,No,No,Married,25,4,0.087,1307.6525,113.7158
+861,20,E-service,No,No,Unmarried,40,2,0.0874,1298.9386,113.5763
+115,59,Plus service,No,No,Unmarried,42,1,0.0863,1309.7941,113.0491
+588,42,Basic service,No,No,Married,46,9,0.0863,1309.4448,112.9403
+35,60,Total service,Yes,Yes,Married,46,13,0.0862,1310.2537,112.8933
+737,28,Basic service,No,No,Married,50,7,0.0863,1306.5384,112.7484
+297,28,Plus service,No,No,Unmarried,40,7,0.0858,1308.1134,112.2048
+411,50,Total service,No,Yes,Married,29,10,0.0853,1312.9817,111.9546
+950,38,E-service,Yes,No,Married,49,3,0.0851,1312.5217,111.7008
+805,33,Plus service,No,No,Married,30,5,0.085,1311.7963,111.5564
+500,25,Plus service,No,Yes,Unmarried,46,13,0.0852,1308.7249,111.46
+344,71,Total service,Yes,Yes,Unmarried,52,17,0.0846,1314.9894,111.2364
+57,27,E-service,No,No,Unmarried,34,8,0.0841,1312.9303,110.3747
+247,64,E-service,No,No,Unmarried,38,0,0.0836,1318.3626,110.1987
+820,48,Plus service,No,No,Unmarried,35,10,0.0832,1319.2502,109.817
+976,57,E-service,Yes,No,Unmarried,51,10,0.0827,1321.293,109.2399
+118,40,Plus service,No,No,Married,29,6,0.0825,1320.7376,109.0195
+749,68,E-service,Yes,No,Unmarried,42,16,0.0825,1321.8714,109.0118
+91,27,E-service,Yes,No,Married,51,3,0.0827,1317.1944,108.8931
+93,52,E-service,Yes,Yes,Married,61,3,0.0816,1324.7608,108.036
+403,43,E-service,No,No,Married,27,3,0.0815,1324.3057,107.9488
+135,57,Plus service,No,No,Unmarried,39,6,0.0813,1325.5226,107.8283
+508,2,Total service,No,No,Unmarried,28,7,0.0862,1250.183,107.7274
+708,48,E-service,No,No,Unmarried,34,7,0.081,1326.4132,107.4003
+272,62,E-service,Yes,No,Unmarried,51,10,0.0808,1327.1995,107.2782
+748,45,E-service,No,No,Married,27,3,0.0809,1326.5231,107.2724
+544,33,Basic service,No,No,Unmarried,58,12,0.0808,1324.8979,107.046
+869,24,Plus service,No,No,Married,31,6,0.0807,1321.7003,106.7101
+607,51,Plus service,No,Yes,Unmarried,38,19,0.0803,1328.7503,106.6759
+883,31,Plus service,Yes,No,Unmarried,46,23,0.0804,1325.4557,106.6204
+727,66,E-service,No,No,Unmarried,39,1,0.0787,1333.9444,105.0236
+539,19,Total service,No,Yes,Unmarried,50,7,0.0786,1324.8128,104.1109
+739,39,Total service,No,Yes,Married,34,10,0.0775,1336.2968,103.6235
+388,67,Total service,Yes,Yes,Married,40,21,0.0772,1338.9612,103.3469
+716,30,Basic service,No,No,Married,51,9,0.0771,1335.4622,102.9997
+881,52,Total service,Yes,Yes,Married,45,19,0.0768,1339.8799,102.9263
+41,10,Plus service,No,No,Unmarried,41,7,0.0783,1312.5016,102.7381
+859,60,Total service,Yes,Yes,Unmarried,56,19,0.0766,1340.867,102.6952
+891,38,Total service,Yes,Yes,Married,55,12,0.0766,1339.0658,102.5954
+948,66,E-service,Yes,No,Married,50,2,0.076,1342.902,102.0286
+693,41,E-service,Yes,No,Married,42,12,0.0761,1341.2977,102.0262
+18,34,Plus service,No,No,Unmarried,48,3,0.076,1340.2559,101.8229
+605,32,E-service,No,No,Married,34,0,0.0759,1340.054,101.6635
+165,60,E-service,Yes,No,Unmarried,46,17,0.0754,1344.6292,101.4256
+991,50,Plus service,No,No,Unmarried,43,6,0.0754,1344.2989,101.3727
+250,33,E-service,No,Yes,Married,33,12,0.0748,1343.6618,100.5235
+339,5,Basic service,No,No,Unmarried,69,0,0.0775,1297.1327,100.5169
+466,71,Total service,Yes,Yes,Unmarried,46,27,0.0744,1348.0142,100.3066
+138,6,Plus service,No,No,Unmarried,43,4,0.0766,1304.687,99.8882
+753,53,E-service,Yes,No,Married,38,15,0.0739,1349.2729,99.7475
+695,24,Total service,No,Yes,Unmarried,46,12,0.0741,1342.2422,99.4683
+582,45,Plus service,No,No,Married,30,8,0.0736,1349.5766,99.3802
+85,45,E-service,Yes,No,Married,52,4,0.0735,1349.8882,99.2727
+5,23,Plus service,No,No,Married,30,9,0.0739,1342.3986,99.1549
+744,42,Plus service,No,Yes,Married,42,9,0.0731,1350.96,98.745
+410,39,E-service,Yes,Yes,Unmarried,59,20,0.073,1350.8831,98.5709
+400,52,Plus service,Yes,No,Married,42,17,0.0726,1353.5846,98.2477
+232,28,Plus service,No,No,Married,40,1,0.0722,1350.3656,97.4381
+217,23,Plus service,No,No,Married,33,7,0.0721,1348.0669,97.1413
+173,64,Total service,Yes,Yes,Married,46,19,0.0714,1358.0025,96.9231
+487,56,Basic service,No,No,Married,58,3,0.0711,1358.595,96.6202
+932,72,Total service,Yes,No,Unmarried,53,12,0.0704,1361.3005,95.8315
+431,45,Basic service,No,No,Unmarried,59,14,0.0705,1359.8575,95.8229
+653,37,Plus service,No,No,Unmarried,42,10,0.0705,1358.5127,95.741
+358,20,E-service,No,No,Unmarried,33,13,0.0706,1350.5162,95.3268
+587,26,Basic service,No,No,Married,41,20,0.0702,1355.5219,95.2184
+446,60,E-service,No,No,Unmarried,32,12,0.0698,1363.2601,95.0887
+365,53,Plus service,No,No,Unmarried,35,15,0.0697,1363.2392,94.9548
+438,42,Total service,Yes,Yes,Unmarried,56,24,0.0695,1362.546,94.7163
+171,22,Total service,Yes,Yes,Married,56,14,0.0695,1355.4485,94.2233
+60,47,E-service,Yes,No,Married,40,16,0.069,1364.8761,94.1754
+502,32,E-service,No,No,Unmarried,35,12,0.0691,1361.5945,94.0964
+347,32,E-service,Yes,No,Unmarried,65,6,0.0686,1363.0923,93.5672
+870,70,E-service,No,No,Unmarried,36,8,0.0683,1368.1707,93.4964
+150,65,E-service,No,No,Unmarried,37,8,0.0679,1369.6886,92.9462
+691,61,E-service,No,No,Married,29,5,0.0677,1370.2485,92.7065
+580,13,Plus service,No,No,Married,34,6,0.0686,1348.2493,92.5212
+275,31,Plus service,No,Yes,Unmarried,62,5,0.0674,1366.7683,92.1235
+126,58,E-service,No,No,Unmarried,36,10,0.0671,1371.8463,92.1045
+84,31,Plus service,No,No,Unmarried,53,2,0.0672,1367.5061,91.8619
+66,36,Basic service,No,No,Married,47,16,0.0666,1370.84,91.3081
+238,39,Total service,No,No,Married,31,6,0.0665,1371.8469,91.2351
+475,60,Total service,No,Yes,Married,44,4,0.0662,1374.9347,91.0771
+925,32,Plus service,No,No,Unmarried,44,10,0.0664,1370.2571,91.0306
+678,14,Plus service,No,Yes,Married,52,2,0.0672,1354.4761,90.9716
+349,60,Total service,Yes,Yes,Married,45,23,0.0658,1376.5636,90.515
+369,63,Basic service,No,No,Unmarried,56,17,0.0655,1377.5615,90.2193
+773,44,Total service,No,Yes,Married,49,2,0.0642,1380.2507,88.643
+579,34,Total service,Yes,Yes,Married,63,10,0.0643,1377.9439,88.5662
+284,58,E-service,Yes,No,Unmarried,70,2,0.0637,1383.2822,88.1466
+353,45,Basic service,No,No,Unmarried,66,11,0.0633,1383.4756,87.5701
+765,62,E-service,No,No,Married,35,2,0.063,1386.0157,87.2813
+216,62,Basic service,No,No,Unmarried,46,27,0.0629,1386.4193,87.1413
+633,24,Plus service,No,No,Married,40,4,0.0633,1376.8461,87.1271
+62,56,Total service,No,Yes,Married,50,1,0.0625,1387.2294,86.7206
+618,16,Plus service,No,No,Unmarried,50,5,0.0631,1370.2881,86.4587
+296,50,Total service,Yes,Yes,Unmarried,52,30,0.0622,1387.9163,86.2656
+147,39,Total service,Yes,Yes,Married,51,21,0.0622,1385.9917,86.2405
+451,46,Plus service,No,No,Married,31,12,0.0619,1388.3157,85.9249
+956,71,Basic service,No,No,Unmarried,48,25,0.0616,1391.0304,85.665
+857,31,Basic service,No,No,Married,47,18,0.0617,1385.5121,85.4527
+389,15,Plus service,No,No,Married,38,5,0.0621,1372.2112,85.202
+401,37,E-service,No,No,Unmarried,43,8,0.0614,1388.409,85.1892
+328,54,Plus service,No,No,Unmarried,43,12,0.061,1392.3385,84.8715
+38,44,Plus service,No,Yes,Married,57,1,0.0609,1391.251,84.7662
+397,32,Plus service,No,No,Unmarried,43,13,0.0609,1388.5501,84.519
+383,69,Plus service,No,No,Married,33,9,0.0606,1394.5062,84.4417
+801,53,Plus service,No,No,Married,37,7,0.0605,1393.7569,84.338
+875,36,Basic service,No,No,Unmarried,48,28,0.0606,1390.7777,84.2385
+28,25,Plus service,No,No,Married,33,11,0.0607,1385.8174,84.16
+215,46,E-service,No,No,Unmarried,42,9,0.0602,1394.0626,83.8979
+441,53,Total service,Yes,Yes,Married,64,10,0.06,1395.3444,83.7807
+142,42,Plus service,No,No,Married,44,2,0.0597,1395.165,83.2377
+166,71,E-service,Yes,No,Married,45,14,0.0594,1398.6854,83.0155
+356,70,Plus service,No,Yes,Unmarried,55,12,0.0591,1399.373,82.7653
+6,41,Plus service,No,No,Unmarried,39,17,0.0592,1396.6593,82.6278
+935,34,Total service,Yes,No,Married,40,21,0.0592,1394.9361,82.5134
+263,61,Plus service,No,No,Unmarried,40,15,0.0589,1399.6752,82.5042
+784,71,Total service,Yes,No,Married,40,19,0.0586,1401.2789,82.115
+642,19,Plus service,No,No,Married,33,11,0.0591,1386.691,81.9399
+554,55,Plus service,No,No,Married,44,2,0.0581,1402.1635,81.4569
+332,65,Basic service,No,No,Married,47,18,0.0578,1403.8682,81.1225
+308,12,Plus service,Yes,No,Unmarried,64,13,0.0588,1378.1176,80.9824
+755,70,E-service,No,No,Married,35,4,0.0576,1404.601,80.9467
+999,70,Plus service,No,Yes,Unmarried,49,18,0.0576,1404.7429,80.8973
+770,42,Basic service,No,No,Married,50,17,0.0575,1402.4638,80.6446
+154,34,Total service,Yes,Yes,Unmarried,54,31,0.0573,1401.2041,80.2707
+944,25,Plus service,No,Yes,Married,38,19,0.0568,1398.8922,79.4534
+64,69,Total service,Yes,No,Married,51,11,0.0563,1409.3251,79.2836
+465,21,Plus service,No,No,Married,39,7,0.0566,1396.7637,79.0493
+289,37,Plus service,No,No,Unmarried,50,9,0.056,1406.4996,78.736
+621,55,Plus service,No,No,Unmarried,47,11,0.0558,1410.0326,78.6824
+24,55,Basic service,No,No,Married,48,19,0.0556,1410.7126,78.4421
+63,35,Basic service,No,No,Unmarried,55,24,0.0558,1406.6767,78.4379
+155,38,Total service,No,Yes,Unmarried,53,13,0.0555,1408.4459,78.1461
+928,51,Basic service,No,No,Unmarried,49,29,0.0552,1411.6315,77.9461
+742,60,Total service,Yes,Yes,Married,57,18,0.0551,1412.9685,77.8106
+265,60,Basic service,No,No,Married,55,13,0.0549,1413.4358,77.6459
+622,18,Basic service,No,No,Unmarried,56,22,0.0555,1397.7519,77.5189
+331,22,Basic service,No,No,Unmarried,51,27,0.0551,1402.4742,77.3158
+613,27,Plus service,No,No,Married,41,7,0.0536,1410.7854,75.6286
+290,48,E-service,No,No,Married,43,1,0.0529,1419.1109,75.1256
+161,50,Plus service,No,No,Married,37,11,0.0526,1420.5424,74.7278
+276,65,E-service,No,No,Married,33,9,0.0524,1422.694,74.5094
+963,49,E-service,Yes,No,Married,51,14,0.0524,1421.2649,74.4153
+651,4,Plus service,No,Yes,Married,38,13,0.0545,1364.3647,74.3196
+631,48,Plus service,No,No,Unmarried,39,20,0.0522,1421.6992,74.2022
+676,52,Plus service,No,No,Unmarried,54,7,0.0521,1422.5416,74.117
+917,56,E-service,Yes,Yes,Married,53,23,0.052,1423.4105,73.9811
+22,68,Basic service,No,No,Married,52,17,0.0513,1426.5513,73.2134
+300,42,E-service,No,No,Married,36,8,0.0512,1424.1851,72.8818
+845,61,Basic service,No,No,Unmarried,73,10,0.051,1427.2238,72.7994
+172,18,Basic service,No,No,Married,48,20,0.0512,1412.1173,72.3249
+258,40,Basic service,No,No,Married,63,9,0.0506,1425.6357,72.1799
+163,59,Basic service,No,No,Married,52,18,0.0505,1428.8719,72.1498
+960,51,Plus service,No,Yes,Married,49,13,0.0496,1431.187,70.9813
+874,54,E-service,No,No,Married,32,12,0.0495,1431.9017,70.873
+690,61,E-service,Yes,No,Married,43,22,0.0492,1433.4556,70.5858
+992,61,E-service,Yes,No,Married,50,16,0.0492,1433.5809,70.5412
+687,60,E-service,No,No,Unmarried,58,0,0.0492,1433.5833,70.5078
+71,40,Basic service,No,No,Married,57,15,0.0489,1431.7765,69.9705
+445,42,Plus service,No,No,Married,36,14,0.0486,1433.2143,69.6373
+931,39,Total service,No,Yes,Married,44,14,0.0475,1436.3967,68.2045
+497,18,E-service,No,No,Married,31,12,0.0478,1423.9821,68.0356
+734,59,Basic service,No,No,Unmarried,57,26,0.0471,1440.759,67.9139
+488,54,Plus service,No,No,Unmarried,56,8,0.0468,1441.4008,67.4754
+426,56,E-service,Yes,No,Married,46,21,0.0468,1441.7832,67.4285
+149,59,E-service,No,No,Married,43,4,0.0465,1443.0387,67.0991
+107,35,Basic service,No,No,Unmarried,61,23,0.0465,1438.5697,66.9495
+639,71,Plus service,No,No,Married,41,10,0.0463,1444.4395,66.9381
+810,56,E-service,Yes,No,Unmarried,54,25,0.046,1444.5601,66.4339
+615,56,Plus service,No,No,Married,42,10,0.046,1444.602,66.4189
+279,48,Plus service,No,No,Unmarried,42,21,0.0452,1446.2283,65.4062
+842,48,Plus service,No,No,Unmarried,42,21,0.0452,1446.2283,65.4062
+437,52,Basic service,No,No,Unmarried,62,23,0.0452,1447.0551,65.3454
+195,18,Total service,Yes,Yes,Married,69,11,0.0455,1432.0579,65.1185
+637,62,E-service,No,No,Married,37,10,0.0449,1449.189,65.0045
+542,55,Plus service,No,No,Married,37,15,0.0448,1448.7845,64.8736
+32,71,Total service,Yes,Yes,Married,53,27,0.0442,1452.1584,64.1894
+512,41,Total service,No,Yes,Married,46,14,0.0441,1448.7391,63.9464
+759,56,Basic service,No,No,Married,61,14,0.044,1451.7597,63.8506
+191,57,Basic service,No,No,Married,54,20,0.044,1451.8861,63.8488
+915,51,Plus service,No,No,Married,46,8,0.0436,1452.6098,63.2913
+818,67,Plus service,No,No,Unmarried,52,13,0.0434,1454.921,63.1039
+573,67,Plus service,No,No,Married,47,7,0.0431,1455.7759,62.798
+718,22,Plus service,No,Yes,Married,44,19,0.0434,1443.1979,62.5795
+916,71,Plus service,No,Yes,Married,55,11,0.0428,1457.2959,62.3548
+220,56,Basic service,No,No,Unmarried,60,26,0.0428,1456.085,62.2955
+934,54,Plus service,No,No,Married,50,5,0.0427,1455.9946,62.2327
+612,68,E-service,No,No,Unmarried,39,20,0.0424,1458.5208,61.8422
+252,42,Total service,Yes,No,Married,48,22,0.0424,1455.0468,61.7583
+800,66,Total service,No,Yes,Married,54,8,0.0421,1459.2943,61.5093
+709,34,Plus service,No,No,Married,36,17,0.042,1454.2357,61.1396
+378,60,E-service,No,No,Married,37,12,0.0416,1460.7549,60.783
+682,67,Plus service,No,No,Married,40,14,0.0416,1461.4693,60.758
+274,48,Basic service,No,No,Unmarried,55,31,0.0416,1459.1303,60.7522
+855,51,Plus service,No,No,Married,37,17,0.0414,1460.6258,60.4004
+647,42,Total service,No,Yes,Married,48,14,0.041,1460.4268,59.8108
+919,62,Plus service,No,No,Unmarried,53,14,0.0406,1464.543,59.4943
+831,15,Plus service,No,Yes,Married,62,3,0.0408,1444.904,59.0055
+804,52,Plus service,No,No,Unmarried,49,18,0.0399,1466.1929,58.4469
+402,41,Plus service,No,Yes,Unmarried,52,26,0.0399,1463.9972,58.4231
+249,33,Basic service,No,No,Married,55,21,0.0397,1462.3722,58.0428
+908,49,E-service,No,No,Married,35,15,0.0396,1466.8405,58.0307
+492,42,Basic service,No,No,Unmarried,62,26,0.0396,1465.4012,58.0086
+498,67,Total service,No,Yes,Married,42,20,0.0395,1469.175,57.9902
+526,55,E-service,No,Yes,Unmarried,52,22,0.039,1469.6318,57.3631
+962,49,Basic service,No,No,Married,54,23,0.0389,1469.2313,57.1654
+200,72,Total service,Yes,Yes,Unmarried,66,30,0.0384,1473.4008,56.6047
+522,48,E-service,No,No,Unmarried,41,21,0.0383,1471.2159,56.3797
+447,57,Plus service,No,No,Married,51,7,0.038,1473.803,55.9512
+398,52,E-service,No,No,Unmarried,46,17,0.0379,1473.2998,55.8764
+453,10,Basic service,No,No,Unmarried,56,26,0.0385,1444.2972,55.5918
+886,50,Plus service,No,No,Unmarried,54,15,0.0377,1473.9617,55.5166
+673,70,Plus service,No,Yes,Married,44,24,0.0375,1476.799,55.3305
+345,56,Plus service,No,No,Unmarried,44,24,0.0371,1476.8115,54.816
+980,55,Plus service,No,No,Unmarried,44,24,0.0371,1476.7164,54.8011
+230,69,Plus service,No,No,Unmarried,51,18,0.0369,1478.7743,54.5912
+421,42,E-service,No,No,Unmarried,58,7,0.0369,1475.1409,54.4765
+814,65,Plus service,No,No,Married,39,18,0.0368,1478.8025,54.4583
+707,6,E-service,No,No,Unmarried,50,5,0.0377,1434.4738,54.1426
+604,19,Plus service,No,No,Unmarried,65,3,0.0368,1464.5101,53.8441
+119,48,Plus service,No,No,Unmarried,55,15,0.0362,1479.1093,53.5186
+110,69,E-service,No,No,Married,40,13,0.0359,1482.7346,53.1625
+620,60,Total service,No,Yes,Unmarried,64,14,0.0359,1481.9647,53.13
+977,37,Plus service,No,No,Married,60,0,0.0357,1478.4239,52.7572
+326,72,Plus service,No,No,Married,54,6,0.0354,1484.757,52.5143
+614,68,Plus service,No,No,Married,52,8,0.0351,1485.645,52.082
+949,69,Total service,Yes,Yes,Married,58,29,0.0348,1486.6446,51.7504
+240,43,Total service,No,Yes,Married,51,15,0.0348,1483.1993,51.6422
+133,56,Total service,No,Yes,Married,47,19,0.0346,1486.3056,51.3775
+357,57,E-service,Yes,No,Married,57,19,0.0345,1486.853,51.2272
+37,54,Total service,Yes,Yes,Unmarried,60,38,0.0344,1486.8269,51.0859
+763,5,Plus service,No,No,Unmarried,43,16,0.0351,1440.0551,50.5897
+760,54,E-service,Yes,No,Unmarried,59,28,0.034,1488.2831,50.5577
+406,70,Plus service,No,No,Married,39,20,0.0339,1490.2261,50.4847
+523,69,Plus service,No,Yes,Married,61,12,0.0338,1490.6037,50.3192
+425,49,E-service,No,No,Married,37,17,0.0335,1489.2129,49.9205
+373,61,E-service,No,No,Unmarried,45,21,0.0332,1491.8246,49.5999
+598,13,Plus service,No,No,Unmarried,54,12,0.0338,1468.101,49.5635
+581,37,E-service,No,No,Married,40,14,0.0331,1488.2137,49.2051
+75,64,Plus service,No,No,Married,48,13,0.0329,1493.508,49.1043
+998,67,Total service,Yes,Yes,Unmarried,59,40,0.0329,1493.8397,49.0863
+404,67,Plus service,No,Yes,Unmarried,60,24,0.0328,1494.0145,49.023
+261,71,Total service,No,Yes,Unmarried,56,23,0.0328,1494.4847,48.9723
+184,53,E-service,Yes,No,Married,63,15,0.0326,1493.2525,48.6993
+665,16,Total service,No,No,Unmarried,59,5,0.0324,1477.4464,47.9371
+556,55,Basic service,No,No,Married,57,25,0.0319,1496.0604,47.788
+973,61,Plus service,No,No,Unmarried,52,21,0.0315,1498.5913,47.1457
+405,61,Basic service,No,No,Married,52,30,0.0311,1499.8417,46.692
+428,42,Basic service,No,No,Married,57,25,0.031,1497.177,46.4775
+237,50,Total service,No,Yes,Married,52,17,0.0309,1499.2271,46.3494
+160,21,Plus service,No,No,Unmarried,44,25,0.0302,1491.1617,45.0067
+47,49,E-service,Yes,No,Married,51,27,0.0299,1502.7728,44.9961
+702,36,E-service,No,No,Unmarried,45,22,0.0299,1499.7439,44.9043
+565,66,Plus service,No,No,Unmarried,55,20,0.0294,1506.7827,44.3596
+45,64,Plus service,No,No,Married,43,20,0.0292,1507.3792,44.072
+947,46,Plus service,No,No,Married,48,15,0.0293,1504.8066,44.0433
+767,60,Total service,No,Yes,Married,48,22,0.0292,1507.0498,44.0328
+953,50,Plus service,No,No,Unmarried,50,24,0.0292,1505.7782,43.9698
+175,65,E-service,No,No,Unmarried,58,13,0.029,1508.3893,43.7414
+799,72,Total service,No,Yes,Married,45,25,0.0289,1509.3147,43.6256
+796,60,Plus service,No,No,Unmarried,53,22,0.0289,1508.1819,43.6215
+989,72,E-service,No,No,Married,40,19,0.0279,1513.1883,42.2195
+111,61,E-service,Yes,No,Married,50,30,0.0277,1513.0739,41.8862
+752,72,Total service,Yes,Yes,Married,68,26,0.0275,1514.7513,41.652
+90,42,Plus service,No,No,Married,47,17,0.0272,1511.8264,41.1643
+516,6,Total service,No,Yes,Married,42,17,0.0279,1473.4159,41.1448
+9,45,Plus service,No,No,Married,59,7,0.0271,1512.8775,41.0369
+586,44,Plus service,No,No,Married,45,19,0.0271,1512.876,40.9567
+432,66,E-service,No,No,Married,42,18,0.0269,1516.5544,40.8102
+315,17,Total service,No,Yes,Married,68,1,0.027,1499.976,40.4531
+692,67,Plus service,No,No,Married,47,19,0.0263,1519.1288,39.9086
+303,29,E-service,No,No,Married,38,19,0.0263,1511.1232,39.7615
+703,60,Plus service,No,No,Unmarried,48,29,0.0255,1521.4262,38.8088
+754,20,Plus service,No,No,Married,51,11,0.0256,1508.1532,38.6717
+268,58,Plus service,No,No,Married,58,10,0.0254,1521.8164,38.5783
+105,23,E-service,No,No,Unmarried,47,21,0.0255,1510.874,38.5694
+78,38,Basic service,No,No,Unmarried,71,27,0.0253,1518.3048,38.4255
+224,37,Plus service,No,No,Married,53,13,0.0249,1519.5838,37.8539
+850,65,Total service,No,Yes,Married,56,19,0.0246,1525.5239,37.5151
+361,22,Plus service,No,No,Married,57,7,0.0247,1513.4881,37.3816
+10,68,E-service,No,No,Married,41,21,0.0244,1526.3468,37.3178
+322,37,Plus service,No,No,Married,51,15,0.0245,1521.0743,37.3168
+920,50,Total service,No,Yes,Married,52,22,0.0242,1525.1923,36.9228
+681,65,E-service,No,Yes,Unmarried,59,27,0.0241,1527.4568,36.8126
+975,57,Plus service,No,No,Unmarried,60,20,0.0238,1527.9264,36.3124
+839,43,Plus service,No,No,Married,49,18,0.0237,1525.7503,36.2132
+295,25,Total service,No,Yes,Married,51,20,0.0236,1519.7787,35.8903
+878,18,Plus service,No,No,Married,45,17,0.0234,1515.3893,35.4682
+959,46,Plus service,No,No,Unmarried,55,24,0.0232,1528.4904,35.4578
+714,72,Total service,Yes,Yes,Married,62,35,0.0231,1531.9063,35.4174
+430,69,E-service,No,No,Married,46,18,0.023,1532.0022,35.2937
+661,45,Plus service,No,No,Unmarried,54,25,0.0229,1529.4217,35.0465
+774,49,Plus service,No,No,Unmarried,63,18,0.0225,1531.9946,34.3956
+717,65,Total service,No,Yes,Married,70,9,0.0223,1534.5589,34.2318
+811,60,Total service,No,Yes,Married,50,26,0.0223,1534.2303,34.1579
+59,41,Plus service,No,No,Unmarried,52,27,0.0221,1531.9517,33.8026
+970,57,Plus service,No,No,Unmarried,63,19,0.022,1535.0977,33.71
+25,14,Plus service,No,No,Married,43,18,0.0222,1515.914,33.6097
+386,60,Plus service,No,No,Married,57,14,0.0218,1535.9354,33.5391
+689,52,Total service,Yes,Yes,Unmarried,64,44,0.0217,1535.3478,33.3624
+704,16,Plus service,No,No,Unmarried,54,20,0.0219,1519.4872,33.2916
+355,17,E-service,No,No,Married,38,19,0.0218,1520.8929,33.2028
+561,65,E-service,No,No,Unmarried,48,28,0.0215,1537.7706,33.0651
+418,65,Plus service,No,No,Married,45,25,0.0214,1538.2688,32.8842
+360,32,Plus service,No,No,Unmarried,50,28,0.0214,1532.0646,32.752
+256,37,Plus service,No,No,Married,53,16,0.0211,1534.8961,32.3523
+910,18,Basic service,No,No,Unmarried,69,28,0.0206,1527.0816,31.4378
+442,1,Plus service,No,No,Unmarried,59,4,0.0213,1473.0959,31.4231
+177,64,Plus service,No,No,Unmarried,55,28,0.0201,1543.1764,31.0673
+885,38,Plus service,Yes,No,Married,56,34,0.0201,1539.0499,30.9699
+930,26,Plus service,No,No,Married,55,13,0.0202,1534.3324,30.967
+79,67,Plus service,No,Yes,Unmarried,68,28,0.0199,1544.2648,30.7751
+219,72,Total service,Yes,Yes,Married,61,39,0.0199,1544.775,30.7403
+853,67,E-service,No,No,Married,45,22,0.0197,1545.2179,30.4292
+359,72,Plus service,No,No,Married,52,21,0.0196,1545.7836,30.374
+844,20,E-service,No,No,Married,41,19,0.0197,1532.3797,30.2398
+507,49,E-service,No,No,Unmarried,54,24,0.0191,1545.4724,29.5295
+264,70,E-service,No,No,Married,53,16,0.019,1548.3382,29.3894
+654,24,Basic service,No,No,Married,58,30,0.0191,1537.7036,29.385
+368,69,Plus service,No,Yes,Unmarried,59,37,0.0188,1548.9981,29.1202
+130,70,Total service,No,Yes,Married,64,18,0.0187,1549.6535,28.9121
+399,48,Plus service,No,Yes,Unmarried,62,33,0.0187,1547.0468,28.9007
+938,61,Plus service,No,No,Unmarried,59,26,0.0185,1549.4033,28.6984
+872,70,Plus service,No,No,Unmarried,59,27,0.0181,1552.0136,28.0561
+837,72,E-service,No,No,Married,59,12,0.018,1552.5111,27.9319
+97,55,Plus service,No,No,Married,53,21,0.0178,1551.6556,27.6257
+719,60,Plus service,No,No,Unmarried,53,32,0.0177,1552.8574,27.4099
+233,71,E-service,No,No,Married,47,23,0.0173,1555.128,26.9554
+628,69,Plus service,No,No,Married,48,27,0.0171,1555.7874,26.6592
+629,69,Basic service,No,No,Married,66,31,0.0169,1556.7771,26.3008
+788,59,Plus service,No,No,Unmarried,54,32,0.0168,1556.3221,26.1191
+267,8,Plus service,No,No,Married,63,1,0.0171,1527.543,26.0457
+3,68,Plus service,No,No,Married,52,24,0.0167,1557.5195,26.0022
+974,72,Plus service,No,No,Unmarried,53,34,0.0165,1558.4738,25.7705
+918,70,Plus service,No,No,Unmarried,68,21,0.0165,1558.3716,25.7524
+809,63,Plus service,No,No,Unmarried,67,22,0.016,1559.9346,24.9669
+236,53,E-service,No,No,Unmarried,57,25,0.016,1558.854,24.9394
+797,72,E-service,No,No,Married,49,23,0.0159,1561.1052,24.8178
+185,71,E-service,No,No,Unmarried,53,30,0.0159,1561.2157,24.751
+624,35,E-service,Yes,No,Married,57,32,0.0158,1556.3275,24.5328
+672,58,E-service,Yes,No,Unmarried,61,42,0.0157,1560.7366,24.4884
+372,40,Plus service,No,No,Married,57,18,0.0157,1557.7914,24.4837
+606,53,E-service,No,No,Unmarried,51,31,0.0153,1561.9725,23.8217
+58,58,Basic service,No,No,Married,62,36,0.0149,1564.2346,23.2316
+945,71,Plus service,No,No,Married,61,19,0.0146,1566.5355,22.8284
+67,28,Plus service,No,No,Married,51,22,0.0146,1558.941,22.754
+593,45,Plus service,No,No,Married,49,27,0.0144,1564.1706,22.5904
+459,69,Plus service,No,No,Unmarried,63,28,0.0143,1567.7323,22.3423
+806,72,Plus service,No,No,Unmarried,66,26,0.014,1569.1568,21.9084
+40,72,Plus service,No,No,Unmarried,57,34,0.0138,1569.9835,21.6103
+828,50,Plus service,Yes,No,Married,68,32,0.0135,1568.7658,21.2483
+304,66,E-service,No,No,Unmarried,61,26,0.0133,1571.5348,20.8875
+33,35,Plus service,No,No,Married,50,26,0.0131,1567.5558,20.6128
+495,53,Plus service,No,No,Married,64,17,0.0129,1571.9673,20.2555
+520,34,Plus service,No,No,Married,49,27,0.0129,1568.5436,20.1728
+876,71,Plus service,No,No,Married,53,29,0.0123,1576.2654,19.3245
+455,55,Total service,No,Yes,Unmarried,65,34,0.0123,1574.839,19.3213
+100,65,E-service,No,No,Unmarried,58,30,0.0122,1576.1026,19.2202
+209,72,Plus service,No,Yes,Unmarried,64,41,0.0122,1576.6691,19.204
+427,62,Total service,No,No,Married,57,21,0.0118,1577.5587,18.6075
+793,41,E-service,No,No,Married,53,22,0.0114,1576.6264,17.9505
+923,72,E-service,No,No,Married,55,24,0.0113,1580.3242,17.8926
+776,70,E-service,No,No,Married,50,29,0.0108,1582.581,17.0377
+144,72,E-service,No,No,Married,60,21,0.0105,1583.8693,16.6241
+254,45,E-service,Yes,No,Unmarried,66,43,0.0104,1581.8005,16.3968
+162,65,Plus service,No,No,Married,64,22,0.0103,1584.2603,16.3105
+17,60,Plus service,No,No,Unmarried,57,38,0.0103,1583.9971,16.2558
+392,72,Total service,No,Yes,Married,60,33,0.01,1586.1793,15.7995
+366,37,Basic service,No,No,Unmarried,76,38,0.0099,1582.5126,15.6375
+204,63,E-service,No,No,Married,63,19,0.0096,1587.002,15.2828
+52,56,E-service,No,No,Married,52,28,0.0094,1587.3067,14.9558
+736,66,E-service,No,No,Unmarried,62,31,0.0094,1588.2111,14.9351
+513,67,E-service,No,No,Married,50,31,0.0094,1588.3477,14.9118
+471,37,E-service,No,No,Married,51,26,0.0093,1585.1939,14.7253
+583,71,Plus service,No,No,Unmarried,70,30,0.009,1590.141,14.368
+489,72,E-service,No,No,Married,55,28,0.0089,1590.6857,14.1959
+559,62,E-service,No,No,Unmarried,76,20,0.0086,1591.555,13.6495
+895,67,E-service,Yes,No,Married,67,38,0.0083,1593.1615,13.21
+415,68,Plus service,No,No,Unmarried,60,40,0.0081,1593.9383,12.9589
+662,59,E-service,No,No,Married,55,29,0.0077,1595.4209,12.2136
+768,30,Plus service,No,No,Married,74,12,0.0077,1591.1476,12.1725
+685,71,Plus service,No,No,Married,67,25,0.0076,1596.672,12.0585
+292,72,Plus service,No,No,Married,63,29,0.0073,1597.6976,11.7167
+469,65,E-service,No,No,Married,59,27,0.0073,1597.4197,11.6688
+643,49,Plus service,No,No,Married,61,28,0.0072,1596.4359,11.5337
+198,65,Plus service,No,No,Married,65,27,0.0071,1598.2934,11.3635
+277,36,E-service,No,No,Unmarried,58,34,0.0071,1595.1424,11.3204
+351,71,Total service,No,Yes,Married,60,39,0.0068,1600.0017,10.8887
+301,67,Plus service,No,No,Married,65,30,0.0059,1603.8389,9.4758
+337,37,Plus service,No,No,Married,54,35,0.0057,1602.1337,9.0837
+527,72,Plus service,No,No,Married,60,36,0.0055,1606.0647,8.791
+743,72,Plus service,No,No,Married,65,33,0.005,1608.2074,8.0491
+335,67,E-service,No,No,Married,60,32,0.005,1608.0606,8.0192
+640,62,Plus service,No,No,Married,59,37,0.005,1607.881,7.9883
+865,72,E-service,No,No,Married,61,34,0.0043,1611.6813,6.8538
+785,67,Basic service,No,No,Unmarried,77,55,0.004,1612.8635,6.38
+832,68,E-service,No,No,Married,57,38,0.0039,1612.9989,6.3486
+242,72,Total service,No,Yes,Married,66,43,0.0036,1614.6001,5.858
+352,72,Plus service,No,No,Married,63,40,0.0034,1615.5725,5.5282
+243,61,Plus service,No,No,Unmarried,76,39,0.0031,1616.6776,5.0125
+696,72,E-service,No,No,Unmarried,75,37,0.003,1617.4402,4.8979
+698,65,Plus service,No,No,Unmarried,72,46,0.0025,1619.9567,3.9834
+414,72,E-service,No,No,Unmarried,69,45,0.0024,1620.3155,3.9364
+68,72,Plus service,No,No,Married,67,44,0.0019,1622.8411,3.1026
+671,72,E-service,No,No,Unmarried,75,48,0.0012,1626.2239,2.0061
+207,72,Plus service,No,No,Married,69,49,0.0011,1627.0177,1.7532
+288,35,Plus service,No,No,Married,66,44,0.001,1626.1312,1.6735
